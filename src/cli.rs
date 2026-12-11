@@ -13,9 +13,9 @@ pub struct Cli {
 
 #[derive(Subcommand)]
 pub enum Commands {
-    /// Scan a log file or directory
+    /// Scan a log file
     Scan {
-        /// Path to log file or directory
+        /// Path to log file, or - to read stdin
         path: String,
         /// Output as JSON
         #[arg(long)]
