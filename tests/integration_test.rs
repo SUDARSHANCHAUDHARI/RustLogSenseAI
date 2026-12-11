@@ -125,6 +125,16 @@ fn test_top_errors_capped_at_5() {
     assert!(analysis.top_errors.len() <= 5);
 }
 
+#[test]
+fn test_top_errors_ties_are_sorted_by_text() {
+    let entries = parser::parse("ERROR b\nERROR a\nERROR c\nERROR c");
+    let analysis = analyzer::analyze(&entries);
+    assert_eq!(
+        analysis.top_errors,
+        vec!["[2x] ERROR c", "[1x] ERROR a", "[1x] ERROR b"]
+    );
+}
+
 // --- Report: health thresholds ---
 
 #[test]
