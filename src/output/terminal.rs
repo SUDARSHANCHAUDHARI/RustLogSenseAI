@@ -55,7 +55,10 @@ mod tests {
 
     #[test]
     fn clean_strips_escape_sequences() {
-        assert_eq!(clean("ERROR \x1b]0;pwned\x07x\x1b[2Jy\r\n"), "ERROR ]0;pwnedx[2Jy");
+        assert_eq!(
+            clean("ERROR \x1b]0;pwned\x07x\x1b[2Jy\r\n"),
+            "ERROR ]0;pwnedx[2Jy"
+        );
         assert_eq!(clean("plain ERROR line"), "plain ERROR line");
     }
 }
