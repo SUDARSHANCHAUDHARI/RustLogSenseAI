@@ -198,7 +198,7 @@ tests/
 
 ## Release Status
 
-Current release: **`v1.1.1`**, published on [crates.io](https://crates.io/crates/logsenseai).
+Releases: [GitHub](https://github.com/SUDARSHANCHAUDHARI/RustLogSenseAI/releases) and [crates.io](https://crates.io/crates/logsenseai).
 
 Each release is verified with formatting, Clippy, tests, an optimized release build, and
 `cargo package` before publishing.

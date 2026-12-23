@@ -1,6 +1,6 @@
 [package]
 name = "logsenseai"
-version = "1.1.1"
+version = "1.1.4"
 edition = "2021"
 authors = ["Sudarshan Chaudhari <sunny.sudarshan@gmail.com>"]
 description = "Log parser and analyzer — detect anomalies, count errors, produce summaries"
