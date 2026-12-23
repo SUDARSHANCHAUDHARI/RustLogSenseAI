@@ -106,7 +106,7 @@ fn test_anomaly_detected_above_10_percent_errors() {
 fn test_no_anomaly_below_10_percent_errors() {
     // 1 error out of 20 = 5% — below threshold
     let log = std::iter::once("ERROR one")
-        .chain(std::iter::repeat("INFO ok").take(19))
+        .chain(std::iter::repeat_n("INFO ok", 19))
         .collect::<Vec<_>>()
         .join("\n");
     let entries = parser::parse(&log);
